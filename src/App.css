@@ -1,0 +1,15 @@
+.tabs-heading {
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  border: 1px solid black;
+}
+
+.tabs-container {
+  display: flex;
+}
+
+.tab-body {
+  height: 200px;
+  border: 1px solid black;
+}
